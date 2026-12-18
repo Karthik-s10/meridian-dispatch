@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "issue-2026-12-18",
+    "issueNumber": 10,
+    "date": "2026-12-18",
+    "displayDate": "December 18, 2026",
+    "title": "AU 12-Month Transfer Freeze, UK 13-Day Cutoff & Battery Engineering",
+    "summary": "Australia locks onshore provider transfers to 12 months through mid-2027; UK Graduate Route 2-year cutoff lands Dec 31; KI Sweden & Oxbridge January funding deadlines near.",
+    "readTime": "4 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Australia",
+        "headline": "12-Month Provider-Transfer Freeze & Agent Commission Ban",
+        "body": "Through June 30, 2027, Australian providers generally cannot enroll transferring students until they complete 12 months of their principal course (up from 6 months), and onshore transfer commissions are banned.",
+        "links": [
+          {
+            "label": "Inphase Global",
+            "url": "https://www.inphase.global/news/australia-student-visa-changes-december-2026"
+          }
+        ]
+      },
+      {
+        "region": "Australia",
+        "headline": "AUD 4,000 Onshore Subclass 500 Charge & Per-Person Fee",
+        "body": "Base Subclass 500 fees remain AUD 2,500 offshore but rise to AUD 4,000 onshore with the AUD 1,500 surcharge (applied per family member included in an onshore application).",
+        "links": [
+          {
+            "label": "Inphase Global",
+            "url": "https://www.inphase.global/news/australia-student-visa-changes-december-2026"
+          },
+          {
+            "label": "Bravo Migration",
+            "url": "https://bravomigration.com.au/australian-visa-changes-december-2026/"
+          }
+        ]
+      },
+      {
+        "region": "UK",
+        "headline": "13 Days Left for the 2-Year Graduate Route Window",
+        "body": "Graduate Route applications submitted on or before December 31, 2026 receive 2 years; from January 1, 2027, bachelor's and master's drop to 18 months while PhDs retain 3 years. Eligibility depends on application date, not graduation date.",
+        "links": [
+          {
+            "label": "World Visa Academy",
+            "url": "https://worldvisaacademy.com/blog/uk-graduate-visa-cut-to-18-months-from-2027-what-international-students-need-to-know"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "Cambridge Central Funding & Oxford Clarendon (Jan Deadlines)",
+        "region": "UK",
+        "deadline": "Jan 5\u20136, 2027",
+        "detail": "Courses with January funding deadlines automatically consider admitted Master's applicants for central university awards (no separate scholarship form required for most schemes).",
+        "links": [
+          {
+            "label": "MyStudyOffers",
+            "url": "https://mystudyoffers.com/blogs/scholarships-january-february-2027-deadlines/"
+          }
+        ]
+      },
+      {
+        "name": "Karolinska Institutet Global Master's Scholarship",
+        "region": "Sweden",
+        "deadline": "Jan 15 / Feb 24, 2027",
+        "detail": "Covers full tuition for ~10 admitted students. Rank KI first on universityadmissions.se by Jan 15, 2027 (docs due Feb 1), then apply for the scholarship Feb 8\u201324, 2027.",
+        "links": [
+          {
+            "label": "MyStudyOffers",
+            "url": "https://mystudyoffers.com/blogs/scholarships-january-february-2027-deadlines/"
+          },
+          {
+            "label": "KI Global Health",
+            "url": "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/masters-programme-in-global-health"
+          }
+        ]
+      },
+      {
+        "name": "France Excellence Eiffel (Last-Chance University Check)",
+        "region": "France",
+        "deadline": "Jan 6, 2027 (Campus France)",
+        "detail": "Universities submit nominations to Campus France by Jan 6, 2027; contact your target university's international office immediately to confirm if late internal submissions remain open.",
+        "links": [
+          {
+            "label": "MyStudyOffers",
+            "url": "https://mystudyoffers.com/blogs/scholarships-january-february-2027-deadlines/"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Nudge Academic Referees Before December 25",
+        "body": "Holiday closures slow reference submissions\u2014follow up now for early-January Oxford, Cambridge, Erasmus Mundus, and Swedish portal deadlines.",
+        "links": [
+          {
+            "label": "MyStudyOffers",
+            "url": "https://mystudyoffers.com/blogs/scholarships-january-february-2027-deadlines/"
+          }
+        ]
+      },
+      {
+        "title": "Lock Your Australian Provider Choice Upfront",
+        "body": "With the 12-month transfer freeze active through June 30, 2027, planning to switch to a cheaper provider after one semester is no longer realistic.",
+        "links": [
+          {
+            "label": "Inphase Global",
+            "url": "https://www.inphase.global/news/australia-student-visa-changes-december-2026"
+          }
+        ]
+      },
+      {
+        "title": "Germany Summer 2027 dMAT & ECTS Realism",
+        "body": "Recent Indian applicant threads show wide dMAT score variance (168\u2013353/400) on similar GPAs (~8.1\u20138.2)\u2014prioritize early prep and exact course-module alignment.",
+        "links": [
+          {
+            "label": "r/studying_in_germany",
+            "url": "https://www.reddit.com/r/studying_in_germany/comments/1yg1bzg/indian_applicant_germany_masters_summer_2027_cgpa/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Battery Technology & Grid-Scale Electrochemistry",
+      "overview": "Bridges electrochemistry, materials physics, thermal management, and power electronics across the full battery value chain\u2014from cell design and manufacturing to BMS control, grid storage, and circular recycling.",
+      "programs": [
+        {
+          "label": "Chalmers University (MSc Electric Power Engineering)",
+          "url": "https://www.chalmers.se/en/education/find-masters-programme/electric-power-engineering-msc/",
+          "note": "2-year English-taught program covering renewable grid integration, EVs, and battery systems."
+        },
+        {
+          "label": "Chalmers Battery Technology Track",
+          "url": "https://www.chalmers.se/en/research/selected-research-areas/battery-technology/education-in-battery-technology/",
+          "note": "Cross-disciplinary battery courses and microcredential spanning ion transport, cell processing, and pack control."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "High-Voltage Live-Line Transmission Technician",
+      "overview": "Construct, inspect, and maintain energized overhead high-voltage transmission towers and renewable grid interconnects across regional corridors\u2014often on FIFO rosters (e.g., 19 on / 9 off).",
+      "howToStart": "No degree needed. Complete a Cert III in ESI Transmission Overhead/Distribution, working-at-heights tickets, and live-line endorsements. Australian postings list AUD 63.57\u2013$77.50/hr plus super and AUD 290\u2013$400/day LAFHA.",
+      "links": [
+        {
+          "label": "Indeed Australia",
+          "url": "https://au.indeed.com/q-high-voltage-operator,-linesman-jobs.html"
+        },
+        {
+          "label": "SEEK Transmission Jobs",
+          "url": "https://au.seek.com/high-voltage-transmission-jobs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-17",
+    "issueNumber": 9,
+    "date": "2026-12-17",
+    "displayDate": "December 17, 2026",
+    "title": "Research Master's Work Rights, Subsequent Entrants & Agricultural Robotics",
+    "summary": "Australia confirms unlimited work rights for Research Master's students while sealing the subsequent-entrant route; Finland sets its Jan 5\u201319, 2027 Helsinki window.",
+    "readTime": "4 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Australia",
+        "headline": "Official Subclass 500 Work Rights Confirmed for Research Master's",
+        "body": "Home Affairs' updated December 2026 Subclass 500 guidance reiterates the 48-hours-per-fortnight cap for coursework Master's students during session\u2014while Master's by Research and PhD students (and their eligible family members) have no work-hour limit, alongside the new November 28 onshore application charge.",
+        "links": [
+          {
+            "label": "Department of Home Affairs",
+            "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          }
+        ]
+      },
+      {
+        "region": "Australia",
+        "headline": "Subsequent Entrant Route Closed Without Exemptions",
+        "body": "Clarifying the October 2026 Student visa overhaul, current Subclass 500 holders can no longer add a partner or child after visa grant as a subsequent entrant, with no exemptions; eligible families (such as PhD students or DFAT/foreign government scholars) must apply together from the same location.",
+        "links": [
+          {
+            "label": "IDP Australia",
+            "url": "https://www.idp.com/australia/study-to-migrate/australia-student-visa-changes-2026/"
+          }
+        ]
+      },
+      {
+        "region": "Finland",
+        "headline": "Autumn 2027 Master's Application Window Set",
+        "body": "The University of Helsinki confirmed its single international Master's application period for Autumn 2027 runs January 5\u201319, 2027.",
+        "links": [
+          {
+            "label": "University of Helsinki",
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "Australian Government RTP Stipend at ANU",
+        "region": "Australia",
+        "deadline": "Open year-round",
+        "detail": "2027 base stipend is AUD 40,475/year (fortnightly) for Master's by Research/PhD applicants, plus relocation/travel, thesis, and paid medical/parental leave. Automatic consideration on HDR admission.",
+        "links": [
+          {
+            "label": "ANU Scholarships",
+            "url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend"
+          }
+        ]
+      },
+      {
+        "name": "University of Helsinki International Master's Scholarships",
+        "region": "Finland",
+        "deadline": "Jan 5\u201319, 2027",
+        "detail": "Evaluated alongside your Autumn 2027 Master's admission submission during the single January application window.",
+        "links": [
+          {
+            "label": "University of Helsinki",
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes"
+          }
+        ]
+      },
+      {
+        "name": "Charles Sturt Digital Agriculture Master's Intake",
+        "region": "Australia",
+        "deadline": "Jan 16, 2027",
+        "detail": "International applications for the March 2, 2027 intake close January 16, 2027 (July 13 intake closes May 22, 2027).",
+        "links": [
+          {
+            "label": "Mastersportal",
+            "url": "https://www.mastersportal.com/studies/476733/agriculture.html"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Pre-Master's Work Experience Beats Applying Fresh",
+        "body": "Commenters advising applicants with a moderate GPA (~6.8/10) or backlogs strongly recommend 1\u20132 years in IT, data, or engineering before applying\u2014helping both admissions and post-study sponsorship.",
+        "links": [
+          {
+            "label": "r/Indians_StudyAbroad",
+            "url": "https://www.reddit.com/r/Indians_StudyAbroad/comments/1pbzgh6/which_country_should_i_choose_for_my_masters_with/"
+          }
+        ]
+      },
+      {
+        "title": "Line Up Your HDR Supervisor Early for RTP Funding",
+        "body": "Contact a prospective supervisor or HDR Convener before lodging your application\u2014having a confirmed supervisor and aligned project is required for merit ranking.",
+        "links": [
+          {
+            "label": "ANU RTP Guide",
+            "url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend"
+          }
+        ]
+      },
+      {
+        "title": "Don't Gamble on Onshore Waiting Windows in Australia",
+        "body": "An applicant who arrived on an ETA while awaiting an offshore-only visa received a formal notice to depart and was granted only after submitting proof of departure.",
+        "links": [
+          {
+            "label": "r/AusVisa Megathread",
+            "url": "https://www.reddit.com/r/AusVisa/comments/1ylajnh/working_holiday_megathread/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Agricultural Robotics & Precision AgriTech",
+      "overview": "Combines computer vision, autonomous navigation, remote sensing, and cyber-physical control systems to automate greenhouse harvesting, variable-rate spraying, crop yield forecasting, and digital-twin farm modeling.",
+      "programs": [
+        {
+          "label": "Europe \u2014 Wageningen University (MSc Biosystems Engineering)",
+          "url": "https://www.wur.nl/en/education/master/masters-biosystems-engineering",
+          "note": "2-year English-taught program backed by Agricultural Biosystems Engineering & AI/Robotics smart cultivation labs."
+        },
+        {
+          "label": "Australia \u2014 Charles Sturt University (Digital Agriculture)",
+          "url": "https://study.csu.edu.au/courses/master-agriculture",
+          "note": "1.5-year Master of Agriculture & 2-year Master of Agricultural Science covering GPS, remote sensing, and farm data systems."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Wind Turbine Rope Access & Blade Repair Technician",
+      "overview": "Work on 2-week vessel rotations onshore and offshore across the North Sea, Denmark, Germany, Norway, or Australia\u2014rappelling down massive composite turbine blades to inspect lightning damage, laminate glass-fiber repairs, and install leading-edge protection.",
+      "howToStart": "No university degree required. Pass an OGUK/climber medical, complete the 5-module GWO Basic Safety Training (BST), and stack GWO Blade Repair (V6) with IRATA Level 1\u20133 rope-access certification. Experienced IRATA L3 specialists earn roughly \u20ac600\u2013\u20ac800/day offshore.",
+      "links": [
+        {
+          "label": "CrewBase Career Guide",
+          "url": "https://crewbase.pro/blog/2026/07/wind-turbine-technician-gwo-irata-career-path-2026"
+        },
+        {
+          "label": "GWO Blade Repair Standard",
+          "url": "https://www.globalwindsafety.org/standards/blade-repair-training-standard"
+        },
+        {
+          "label": "Swire 15-Day Package",
+          "url": "https://swire-re.com/academy/gwo-blade-repair-career-changer-package/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-16",
+    "issueNumber": 8,
+    "date": "2026-12-16",
+    "displayDate": "December 16, 2026",
+    "title": "Australia's PR Points Test Overhaul & UK 10-Year Settlement Plan",
+    "summary": "Australia locks in skills-assessment-at-invitation rules today and overhauls points from July 1, 2027, removing Professional Year points.",
+    "readTime": "4 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Australia",
+        "headline": "Major Skilled PR Points Test & Skills Assessment Reform",
+        "body": "Registered December 15, two phases reshape Subclass 189, 190, and 491 pathways: starting Dec 16, 2026, you must already hold a valid skills assessment at the time of invitation. From July 1, 2027, ages 21\u201329 earn 40 points, Superior English doubles to 40, PhDs/priority skills earn 50 (non-stacking), Professional Year points are removed, and regional study points leave Subclass 189 (kept for 190/491).",
+        "links": [
+          {
+            "label": "Times of India",
+            "url": "https://timesofindia.indiatimes.com/education/study-abroad/australia-changes-skilled-pr-visa-rules-from-december-16-what-indian-graduates-need-to-know-about-new-assessment-and-invitation-rules/articleshow/136777812.cms"
+          },
+          {
+            "label": "r/AusVisa Breakdown",
+            "url": "https://www.reddit.com/r/AusVisa/comments/1yl3pm3/points_test_reform_is_now_law_f2026l01742_what/"
+          }
+        ]
+      },
+      {
+        "region": "UK",
+        "headline": "Tighter University Sponsor Completion Rules",
+        "body": "UK Student visa sponsors must maintain an 85% course completion rate, rising to 90% from June 1, 2027, prompting stricter offer screening and compliance checks.",
+        "links": [
+          {
+            "label": "upGrad Visa Tracker",
+            "url": "https://www.upgrad.com/study-abroad/articles/how-are-current-immigration-and-visa-rules-in-usa-uk-canada-and-australia-affecting-indian-student/"
+          }
+        ]
+      },
+      {
+        "region": "UK",
+        "headline": "Planned 10-Year Settlement Baseline",
+        "body": "Confirmed plans point toward a standard 10-year settlement timeline (with shorter routes for higher earners), though legislation is not yet in force.",
+        "links": [
+          {
+            "label": "upGrad Visa Tracker",
+            "url": "https://www.upgrad.com/study-abroad/articles/how-are-current-immigration-and-visa-rules-in-usa-uk-canada-and-australia-affecting-indian-student/"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "Heinrich B\u00f6ll Foundation Master's & PhD Scholarships",
+        "region": "Germany",
+        "deadline": "Jan 15 \u2013 Mar 1, 2027",
+        "detail": "Supports international graduates (priority for DAC countries including India) who have not yet taken up residence in Germany.",
+        "links": [
+          {
+            "label": "Heinrich-B\u00f6ll-Stiftung",
+            "url": "https://www.boell.de/en/scholarships"
+          }
+        ]
+      },
+      {
+        "name": "ETH Zurich D-BSSE Scientific Talent Initiative",
+        "region": "Switzerland",
+        "deadline": "Check department",
+        "detail": "New funding initiative announced December 13, 2026 centered on scientific talent, innovation, and entrepreneurship in Basel.",
+        "links": [
+          {
+            "label": "ETH Zurich CBB",
+            "url": "https://cbb.ethz.ch/"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Rethink Professional Year & Regional Study Math",
+        "body": "With Professional Year points disappearing and regional points leaving Subclass 189 on July 1, 2027, secure skills assessments before EOI invitations.",
+        "links": [
+          {
+            "label": "r/AusVisa",
+            "url": "https://www.reddit.com/r/AusVisa/comments/1yl3pm3/points_test_reform_is_now_law_f2026l01742_what/"
+          }
+        ]
+      },
+      {
+        "title": "Don't Wait Until July for Uni-Assist in Germany",
+        "body": "With APS and offer in hand, Expatrio blocked account setup takes ~1 day and Mumbai VFS can approve under two weeks\u2014July Uni-Assist submissions create multi-week bottlenecks.",
+        "links": [
+          {
+            "label": "Indian Applicant Timeline",
+            "url": "https://www.reddit.com/r/studying_in_germany/comments/1rhatvu/my_complete_germany_masters_application_timeline/"
+          }
+        ]
+      },
+      {
+        "title": "Holiday Processing & Migration Agents in Australia",
+        "body": "Home Affairs keeps processing through late December (lighter staffing aside from public holidays), and migration agents do not speed up straightforward visa queues.",
+        "links": [
+          {
+            "label": "r/AusVisa",
+            "url": "https://www.reddit.com/r/AusVisa/comments/1ylajnh/working_holiday_megathread/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Computational Biology & AI-Driven Bioinformatics",
+      "overview": "Pairs machine learning, statistical genomics, and systems modeling with large-scale biological datasets\u2014powering AI drug discovery, personalized medicine, protein design, and clinical diagnostics.",
+      "programs": [
+        {
+          "label": "Europe \u2014 ETH Zurich (MSc Computational Biology & Bioinformatics)",
+          "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/computational-biology-and-bioinformatics.html",
+          "note": "2-year English-taught joint degree with UZH & University of Basel in Basel's biotech hub."
+        },
+        {
+          "label": "Australia \u2014 UniMelb (MSc Bioinformatics) & UQ",
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-science-bioinformatics/",
+          "note": "Melbourne Biomedical Precinct (30+ hospitals/institutes incl. CSIRO & Peter Mac); UQ offers 1\u20132 year options."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Offshore Marine Mammal Observer (MMO) & PAM Specialist",
+      "overview": "Rotational contracts aboard survey vessels, construction ships, and offshore wind farm sites scanning mitigation zones for whales, dolphins, and seals while running Passive Acoustic Monitoring (PAM) hydrophones.",
+      "howToStart": "Entry-level MMOs earn roughly \u00a3180\u2013\u00a3250/day (\u00a3250\u2013\u00a3350+/day with PAM). Pair marine fieldwork experience with a JNCC-recognised MMO course, GWO BST or STCW, sea survival, and an offshore medical.",
+      "links": [
+        {
+          "label": "Offshore Wind Scotland",
+          "url": "https://www.offshorewindscotland.org.uk/skills-for-offshore-wind/engagement-tool/jobs-roles-in-offshore-wind/offshore-wind-marine-mammal-observer/"
+        },
+        {
+          "label": "JNCC MMO Training",
+          "url": "https://jncc.gov.uk/our-work/marine-mammal-observer-training/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-15",
+    "issueNumber": 7,
+    "date": "2026-12-15",
+    "displayDate": "December 15, 2026",
+    "title": "Australia's Genuine Student Test, MD115 Bands & UK GREAT Scholarships",
+    "summary": "Inside Australia's 150-word GS format and traffic-light visa processing, plus \u00a310,000 UK GREAT awards for Indian applicants.",
+    "readTime": "3 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Australia",
+        "headline": "Genuine Student (GS) Word-Limit Format & Evidence Rules",
+        "body": "In ImmiAccount, Subclass 500 applicants must answer four mandatory GS questions capped at 150 words each; claims carry the most weight when tied directly to uploaded transcripts, work letters, and AUD 29,710/year financial proof.",
+        "links": [
+          {
+            "label": "ApplyBoard",
+            "url": "https://www.applyboard.com/blog/australia-2026-student-visa-updates"
+          }
+        ]
+      },
+      {
+        "region": "Australia",
+        "headline": "Traffic-Light Visa Processing Priority (MD 115)",
+        "body": "Offshore Subclass 500 applications are triaged into Green (<80% allocation, fastest), Amber (80\u2013115%, standard), or Red (>115%, slower).",
+        "links": [
+          {
+            "label": "IDP Education",
+            "url": "https://www.idp.com/turkey/blog/visa-rules-for-internaional-students-australia/"
+          }
+        ]
+      },
+      {
+        "region": "UK",
+        "headline": "Current Student & Graduate Route Visa Fees",
+        "body": "UK visa application charges sit at \u00a3524 for the Student visa and \u00a3880 for the Graduate Route visa.",
+        "links": [
+          {
+            "label": "IDP Middle East",
+            "url": "https://www.idp.com/middleeast/blog/visa-updates-and-how-to-budget/"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "GREAT Scholarships 2027\u201328 (India)",
+        "region": "UK",
+        "deadline": "Spring 2027 (varies)",
+        "detail": "\u00a310,000 toward tuition for a 1-year Master's at Bristol, Durham, King's Business School, Queen's Belfast, Brunel, Westminster, Royal College of Art, and UWE Bristol.",
+        "links": [
+          {
+            "label": "British Council India",
+            "url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/india"
+          }
+        ]
+      },
+      {
+        "name": "Australia Awards Eligibility Clarification",
+        "region": "Australia",
+        "deadline": "N/A for India",
+        "detail": "India is not a participating country in Australia Awards; Indian candidates should focus on university merit awards (10%\u201350%) or Research Training Program (RTP) stipends.",
+        "links": [
+          {
+            "label": "Goodwind Guide",
+            "url": "https://goodwind.in/blogs/scholarships-indian-students-study-abroad-2027/"
+          }
+        ]
+      },
+      {
+        "name": "Macquarie University International Scholarships",
+        "region": "Australia",
+        "deadline": "Rolling / intake-based",
+        "detail": "Country- and discipline-specific coursework and research awards filterable by citizenship and study area.",
+        "links": [
+          {
+            "label": "Macquarie University",
+            "url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Coordinate OSHC & OVHC Before Lodging Subclass 485",
+        "body": "You must attach Overseas Visitor Health Cover proof when lodging a 485\u2014even if OSHC still has months left\u2014so align start dates carefully to avoid gaps or double-paying.",
+        "links": [
+          {
+            "label": "r/AusVisa",
+            "url": "https://www.reddit.com/r/AusVisa/comments/1yi7m1m/ovhc_start_date_for_a_subclass_485_visa_with/"
+          }
+        ]
+      },
+      {
+        "title": "Draft Your 150-Word GS Answers Offline",
+        "body": "Tie every sentence to an uploaded document before opening ImmiAccount so you don't waste the tight word cap on generic prose.",
+        "links": [
+          {
+            "label": "ApplyBoard",
+            "url": "https://www.applyboard.com/blog/australia-2026-student-visa-updates"
+          }
+        ]
+      },
+      {
+        "title": "Cut Rent Without Sacrificing Transit",
+        "body": "Consider commuter towns outside central Dublin, outer Australian share-houses, or bill-inclusive halls in UK cities like Leeds or Sheffield.",
+        "links": [
+          {
+            "label": "IDP Budgeting Guide",
+            "url": "https://www.idp.com/middleeast/blog/visa-updates-and-how-to-budget/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Sustainable Energy & Grid-Scale Clean Power Engineering",
+      "overview": "Tackles renewable generation, grid-scale storage, and sector coupling\u2014integrating solar, wind, and battery networks with heating, cooling, and industrial power demand.",
+      "programs": [
+        {
+          "label": "Europe \u2014 TU Delft (MSc Sustainable Energy Technology)",
+          "url": "https://www.tudelft.nl/en/education/programmes/masters/set/msc-sustainable-energy-technology",
+          "note": "2-year English-taught (120 ECTS) with Electrical Energy and Heating/Cooling tracks."
+        },
+        {
+          "label": "Australia \u2014 UNSW Sydney (M.Eng Renewable Energy)",
+          "url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-renewable-energy",
+          "note": "Integrates 60 days of engineering professional practice with deep solar/clean-energy partnerships."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Seasonal Wildland & Forest Firefighter",
+      "overview": "Spend 3-to-6-month contracts outdoors in national parks and state forests\u2014suppressing bushfires, running hazard-reduction burns, operating chainsaws and 4WD fire tankers, and camping on remote deployments.",
+      "howToStart": "Forest Fire Management Victoria and Forestry Corporation of NSW typically open recruitment June\u2013August. No prior fire tickets required (training provided)\u2014just a manual driver's license, valid work rights, and passing the medical/weighted-pack fitness test.",
+      "links": [
+        {
+          "label": "Forestry Corp NSW",
+          "url": "https://www.forestrycorporation.com.au/careers/job-vacancies-list/seasonal-firefighters"
+        },
+        {
+          "label": "DEECA Position Summary",
+          "url": "https://jobs.careers.vic.gov.au/depts/pff/docs/DEECA_Seasonal_FFOO_Position_Summary.pdf"
+        },
+        {
+          "label": "r/Wildfire Thread",
+          "url": "https://www.reddit.com/r/Wildfire/comments/1sovxlj/another_australian_wildfire_question/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-14",
+    "issueNumber": 6,
+    "date": "2026-12-14",
+    "displayDate": "December 14, 2026",
+    "title": "Germany's dMAT Rule for APS India & Dutch Excellence Scholarships",
+    "summary": "Selected Indian Master's applicants for Germany need dMAT before APS issuance; TU Delft, Twente, Radboud, and Leiden scholarship windows open.",
+    "readTime": "4 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Germany",
+        "headline": "dMAT Requirement for Selected Indian Master's Applicants",
+        "body": "Selected Indian Master's applicants must submit a dMAT score (\u20ac150 to g.a.s.t.) before APS India issues the final certificate (plus \u20b918,000 APS fee). January 2027 dMAT registration closes January 4, 2027.",
+        "links": [
+          {
+            "label": "Education Vibes",
+            "url": "https://educationvibes.in/blogs/aps-germany"
+          },
+          {
+            "label": "Visarun AI",
+            "url": "https://visarun.ai/blog/europe-student-visa-delays-for-indians-2026"
+          }
+        ]
+      },
+      {
+        "region": "Australia",
+        "headline": "Post-Study Employer Sponsorship Priorities (Directions 121 & 122)",
+        "body": "Subclass 482 and 186 applications prioritize Construction, Healthcare, Teaching, Agriculture/Aquaculture, Resources, and Defence first, followed by Specialist Skills.",
+        "links": [
+          {
+            "label": "MinterEllison",
+            "url": "https://www.minterellison.com/insights/2026/12/australian-visa-changes-update-for-employers-december-2026"
+          }
+        ]
+      },
+      {
+        "region": "Australia",
+        "headline": "2026 Enrolment Dip & Refusal Context",
+        "body": "New international commencements fell 12% in the first eight months of 2026, with nearly one in four student visa applications refused by mid-year.",
+        "links": [
+          {
+            "label": "Universities Australia",
+            "url": "https://universitiesaustralia.edu.au/media-item/universities-australia-warns-international-student-visa-cuts-will-cost-jobs-and-billions-in-revenue/"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "TU Delft Justus & Louise van Effen Excellence",
+        "region": "Netherlands",
+        "deadline": "Check faculty window",
+        "detail": "16 full MSc scholarships (2 per faculty) covering full tuition plus living expenses, plus 2 partial Microelectronics awards.",
+        "links": [
+          {
+            "label": "TU Delft",
+            "url": "https://www.tudelft.nl/onderwijs/studievoorlichting/praktische-zaken/scholarships"
+          }
+        ]
+      },
+      {
+        "name": "University of Twente (UTS) & ITC Awards",
+        "region": "Netherlands",
+        "deadline": "Through Apr 1, 2027",
+        "detail": "UTS awards \u20ac3,000\u2013\u20ac22,000/yr; ITC Early Bird waives 40% tuition and ITC Excellence grants up to \u20ac25,000.",
+        "links": [
+          {
+            "label": "Youth Works Hub",
+            "url": "https://youthworkshub.org/33249"
+          }
+        ]
+      },
+      {
+        "name": "Automatic AU Discounts for Indian Applicants",
+        "region": "Australia",
+        "deadline": "Automatic on admission",
+        "detail": "La Trobe High Achiever (15\u201325%), QUT Merit (25%/sem), RMIT Future Leaders (20%), and Wollongong PG Excellence (30% for 75+ WAM).",
+        "links": [
+          {
+            "label": "StudyIn Guide",
+            "url": "https://gostudyin.com/india/study-in-australia/study-guides/scholarships-in-australia-for-indian-students/"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Submit APS Early Even Before Taking dMAT",
+        "body": "Lodge your APS document packet first to enter the verification queue\u2014worthwhile given late-2026 DV-10 verification delays of 4\u20136+ weeks.",
+        "links": [
+          {
+            "label": "r/studying_in_germany",
+            "url": "https://www.reddit.com/r/studying_in_germany/comments/1y39l02/aps_india_dmat_2027_can_i_apply_for_aps_in/"
+          }
+        ]
+      },
+      {
+        "title": "Never Cancel a Subclass 500 to Trigger a Bridging Visa",
+        "body": "Cancelling an active Student visa immediately cancels an inactive Bridging Visa A (BVA), leaving you unlawful in Australia.",
+        "links": [
+          {
+            "label": "r/AusVisa",
+            "url": "https://www.reddit.com/r/AusVisa/comments/1ych8qs/new_bridging_visa_rule_from_5_dec_2026_read_the/"
+          }
+        ]
+      },
+      {
+        "title": "Count Backwards from Consular Processing Windows",
+        "body": "Published clocks: ~60 days for Hungary/Netherlands, up to 90 days at Italy's Mumbai consulate, and open-ended multi-month waits in Germany.",
+        "links": [
+          {
+            "label": "Visarun AI",
+            "url": "https://visarun.ai/blog/europe-student-visa-delays-for-indians-2026"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Computational Architecture & Robotic Fabrication",
+      "overview": "Combines algorithmic design, structural simulation, material science, and industrial robotics to 3D-print concrete, wind fiber-composites, and assemble precision timber structures.",
+      "programs": [
+        {
+          "label": "Europe \u2014 University of Stuttgart (ITECH M.Sc.)",
+          "url": "https://www.uni-stuttgart.de/en/study/study-programs/Integrative-Technologies-and-Architectural-Design-Research-ITECH-M.Sc./",
+          "note": "4-semester English-taught program (Winter deadline Feb 15) across ICD & ITKE robotic labs."
+        },
+        {
+          "label": "Australia \u2014 RMIT University (MDIT)",
+          "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-design-innovation-and-technology-mc231",
+          "note": "2-year degree with Digital Fabrication & Advanced Manufacturing stream."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Alpine Ski Patroller & Avalanche Safety Specialist",
+      "overview": "Spend winter seasons outdoors on alpine peaks doing avalanche hazard mitigation, rope/sled rescues, and wilderness emergency care\u2014often alternating northern- and southern-hemisphere winters.",
+      "howToStart": "No university degree required; bring strong all-terrain skiing/snowboarding ability and basic first aid for a resort assessment, then train on the job in ropes, sleds, comms, and avalanche safety.",
+      "links": [
+        {
+          "label": "Australian Ski Patrol Association",
+          "url": "https://www.skipatrol.org.au/becoming-a-patroller/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-13",
+    "issueNumber": 5,
+    "date": "2026-12-13",
+    "displayDate": "December 13, 2026",
+    "title": "Nordic & EU Proof-of-Funds Benchmarks + Stipendium Hungaricum",
+    "summary": "Australia previews a mid-2027 transfer visa stream; fresh benchmarks cover Sweden, Finland, Norway, Belgium, and Ireland.",
+    "readTime": "4 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Australia",
+        "headline": "Dedicated 'Student Transfer Visa' Stream Coming Mid-2027",
+        "body": "Students switching education providers will be routed through a dedicated transfer visa stream from mid-2027, alongside tighter agent-commission oversight.",
+        "links": [
+          {
+            "label": "ANZ Global Education",
+            "url": "https://anzglobal.com.au/blog/australia-international-education-framework-2026"
+          }
+        ]
+      },
+      {
+        "region": "Sweden",
+        "headline": "15-Hour Work Limit & SEK 10,656/Month Funds",
+        "body": "Swedish student permits granted on or after June 11, 2026 cap term-time work at 15 hours/week with SEK 10,656/month required living funds plus tuition.",
+        "links": [
+          {
+            "label": "IBS Overseas",
+            "url": "https://ibsoverseas.com/student-visa-money-work-rules-by-country/"
+          }
+        ]
+      },
+      {
+        "region": "Europe",
+        "headline": "Finland, Norway, Belgium & Ireland Benchmarks",
+        "body": "Finland: \u20ac800/mo & 30 hrs/wk (up to 2-yr post-study permit). Norway: NOK 15,488/mo & 20 hrs/wk. Belgium: \u20ac1,062 net/mo. Ireland: \u20ac10,000 for 8+ month courses & up to 24 mo Stamp 1G.",
+        "links": [
+          {
+            "label": "IBS Overseas",
+            "url": "https://ibsoverseas.com/student-visa-money-work-rules-by-country/"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "Neurasmus Erasmus Mundus Joint Master's",
+        "region": "Europe-wide",
+        "deadline": "Dec 15, 2026 (closed)",
+        "detail": "Fully funded neuroscience/neurotechnology Master's with \u20ac1,400/month living allowance plus \u20ac4,500/semester tuition & insurance.",
+        "links": [
+          {
+            "label": "ScholarshipClaude",
+            "url": "https://scholarshipclaude.com/blog/science-leuven-scholarship-application-guide"
+          }
+        ]
+      },
+      {
+        "name": "Stipendium Hungaricum 2027\u20132028",
+        "region": "Hungary",
+        "deadline": "Jan 15, 2027 (14:00 CET)",
+        "detail": "Full tuition, free dorm room (or HUF 40,000/mo), health cover, and HUF 43,700/mo stipend.",
+        "links": [
+          {
+            "label": "Official Call PDF",
+            "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Science@Leuven Scholarship",
+        "region": "Belgium",
+        "deadline": "Feb 15, 2027",
+        "detail": "\u20ac12,000/year for up to 2 years plus partial tuition waiver for KU Leuven Faculty of Science non-EEA Master's students.",
+        "links": [
+          {
+            "label": "KU Leuven",
+            "url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"
+          }
+        ]
+      },
+      {
+        "name": "UTS Postgraduate Coursework Scholarships",
+        "region": "Australia",
+        "deadline": "Rolling",
+        "detail": "Academic Excellence (30%), VC Postgraduate (100%), and South Asia Merit (15%) tuition waivers.",
+        "links": [
+          {
+            "label": "UTS Sydney",
+            "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/international"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Apply for German Dorms Before Admission",
+        "body": "Conditional Studierendenwerk dorm offers (~\u20ac280/mo warm rent in cities like Heidelberg) simply cancel if you aren't admitted.",
+        "links": [
+          {
+            "label": "r/studying_in_germany",
+            "url": "https://www.reddit.com/r/studying_in_germany/comments/1mho14l/got_accommodation_before_admission/"
+          }
+        ]
+      },
+      {
+        "title": "Don't Rely on a Long German Residence Card Expiry",
+        "body": "Even if your physical \u00a716b card looks valid for extra years, student status legally ends upon graduation\u2014switch promptly to the 18-month \u00a720 job-seeker permit.",
+        "links": [
+          {
+            "label": "r/studying_in_germany",
+            "url": "https://www.reddit.com/r/studying_in_germany/comments/1s2m8ps/graduating_in_oct_2026_but_student_permit_is/"
+          }
+        ]
+      },
+      {
+        "title": "Pick Master's Programs by Graduate Outcomes",
+        "body": "Check where alumni actually get hired; adjacent pivots (e.g. data science to AI/ML or finance) work well when clearly motivated.",
+        "links": [
+          {
+            "label": "r/UniUK",
+            "url": "https://www.reddit.com/r/UniUK/comments/1yjfvpd/thinking_about_doing_a_masters_or_phd_read_this/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Quantum Engineering & Quantum Technology",
+      "overview": "Translates quantum physics into superconducting and photonic quantum processors, ultra-precision sensors, quantum comms links, and error-correction systems.",
+      "programs": [
+        {
+          "label": "Europe \u2014 ETH Zurich (MSc Quantum Engineering)",
+          "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/quantum-engineering.html",
+          "note": "2-year English-taught bridging EE, IT, and physics with QuanTech workshops."
+        },
+        {
+          "label": "Australia \u2014 UQ (Master of Quantum Technology)",
+          "url": "https://study.uq.edu.au/study-options/programs/master-quantum-technology-5711",
+          "note": "1.5-year degree with three semester-long lab research projects."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Forest & Canopy Ecology Field Researcher",
+      "overview": "Rig single-rope systems to ascend 30\u201360 meter rainforest trees, set up canopy 'treeboat' stations, and monitor biodiversity and carbon cycling in remote terrain.",
+      "howToStart": "Apply for field assistant roles at rainforest stations (like NCF Western Ghats) or complete 6-day intensives like Canopy Research Tree Week with no prior climbing experience required.",
+      "links": [
+        {
+          "label": "Tree Climbing Planet",
+          "url": "https://treeclimbingplanet.com/courses/canopy-research-tree-week/"
+        },
+        {
+          "label": "NCF Western Ghats",
+          "url": "https://www.ncf-india.org/western-ghats/research-assistant-rainforest-ecology-and-restoration-western-ghats"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-12",
+    "issueNumber": 4,
+    "date": "2026-12-12",
+    "displayDate": "December 12, 2026",
+    "title": "France's \u20ac3,941 Tuition Reform, UK Maintenance & Space Engineering",
+    "summary": "France reserves up to 60% of scholarship funding for priority tech fields; UK living-fund thresholds rise for Sep 2027 entry.",
+    "readTime": "4 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "France",
+        "headline": "Standardized Non-EU Master's Tuition & Priority-Field Funding",
+        "body": "Standardized public fees sit at ~\u20ac3,941/year for Master's, full exemptions cap at 10%, and up to 60% of scholarship funds target AI, digital tech, quantum, and biotech.",
+        "links": [
+          {
+            "label": "Y-Axis",
+            "url": "https://www.y-axis.com/news/france-revised-tuition-fees-non-eu-students-2026-opportunities/"
+          }
+        ]
+      },
+      {
+        "region": "UK",
+        "headline": "Higher Student Visa Living Funds (Since Nov 30, 2026)",
+        "body": "Applicants must show \u00a31,570/month in London (\u00a314,130 for 9 months) or \u00a31,203/month outside London (\u00a310,827 for 9 months) plus unpaid first-year tuition.",
+        "links": [
+          {
+            "label": "StudyIn UK",
+            "url": "https://gostudyin.com/india/study-in-uk/study-guides/september-intake-timeline/"
+          }
+        ]
+      },
+      {
+        "region": "Australia",
+        "headline": "Horizon Europe Association vs. AUD 3.6B Research Cuts",
+        "body": "Association with Horizon Europe opens joint research paths even as Universities Australia warns AUD 3.6B in domestic cuts could strain research capacity.",
+        "links": [
+          {
+            "label": "Universities Australia",
+            "url": "https://universitiesaustralia.edu.au/media-item/international-student-visa-cost-increase-is-a-blow-to-australias-international-competitiveness/"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "EPFL Master Excellence Fellowships",
+        "region": "Switzerland",
+        "deadline": "Dec 15, 2026 (closed)",
+        "detail": "CHF 10,000 per semester (up to 4 semesters) plus guaranteed housing.",
+        "links": [
+          {
+            "label": "EPFL",
+            "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/"
+          }
+        ]
+      },
+      {
+        "name": "VLIR-UOS ICP Connect Scholarships",
+        "region": "Belgium",
+        "deadline": "Feb 28, 2027 (overall)",
+        "detail": "Full scholarships across 12 English-taught Master's programs (some close earlier, e.g. KU Leuven Food Tech Feb 1).",
+        "links": [
+          {
+            "label": "VLIR-UOS",
+            "url": "https://www.vliruos.be/get-funded/calls/icp-connect-2027-2028"
+          }
+        ]
+      },
+      {
+        "name": "Griffith VC International Scholarship",
+        "region": "Australia",
+        "deadline": "Apr 10, 2027",
+        "detail": "50% off tuition for full Master's coursework degree (requires 6.0/7.0 GPA equivalent).",
+        "links": [
+          {
+            "label": "Griffith University",
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Netherlands Job Hunt \u2014 Target Graduate Schemes",
+        "body": "Dutch language increasingly differentiates candidates; target structured multinational graduate schemes and specialized detacheringsbureaus.",
+        "links": [
+          {
+            "label": "r/Netherlands",
+            "url": "https://www.reddit.com/r/Netherlands/comments/1t4a6co/masters_graduate_in_the_netherlands_cant_find_a/"
+          }
+        ]
+      },
+      {
+        "title": "Tailor Every SOP to Specific Labs",
+        "body": "Name faculty labs directly, attend virtual open houses, and use optional info boxes to contextualize transcript dips.",
+        "links": [
+          {
+            "label": "r/gradadmissions",
+            "url": "https://www.reddit.com/r/gradadmissions/comments/1iteik4/got_into_my_dream_school_mit_despite_low_gpa/"
+          }
+        ]
+      },
+      {
+        "title": "UK 28-Day Bank Statement Rule",
+        "body": "Living funds + unpaid tuition must sit untouched for 28 consecutive days, statement dated max 31 days before submission.",
+        "links": [
+          {
+            "label": "StudyIn UK",
+            "url": "https://gostudyin.com/india/study-in-uk/study-guides/september-intake-timeline/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Space Systems Engineering & Orbital Autonomy",
+      "overview": "Covers spacecraft architecture, orbital mechanics, satellite comms, reusable launch systems, and space debris mitigation.",
+      "programs": [
+        {
+          "label": "Europe \u2014 ISAE-SUPAERO (TAS ASTRO, Toulouse)",
+          "url": "https://www.isae-supaero.fr/en/programmes/advanced-master-in-space-systems-engineering-tas-astro/",
+          "note": "1-year English-taught with CNES, ESA, Airbus & Thales Alenia Space lecturers."
+        },
+        {
+          "label": "Australia \u2014 UNSW Canberra (Master of Space Engineering)",
+          "url": "https://www.unsw.edu.au/study/postgraduate/master-of-space-engineering",
+          "note": "1-year degree with satellite ground stations, cleanrooms & concurrent engineering lab."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Subsea ROV Pilot-Technician",
+      "overview": "Work aboard ocean research vessels, cable-layers, and offshore wind support ships piloting tethered underwater robots with sonar, cameras, and robotic arms.",
+      "howToStart": "Electronics, mechanics, or robotics background plus BOSIET, STCW, offshore medical, and IMCA-aligned ROV pilot training.",
+      "links": [
+        {
+          "label": "Deep Trekker Guide",
+          "url": "https://www.deeptrekker.com/news/rov-pilot"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-11",
+    "issueNumber": 3,
+    "date": "2026-12-11",
+    "displayDate": "December 11, 2026",
+    "title": "Dutch 2027 Salary Floors, Luxembourg Single Permits & Neuromorphic Chips",
+    "summary": "Australia shifts toward research and regional skills; Luxembourg doubles initial work permits to 2 years and cuts decisions to 90 days.",
+    "readTime": "4 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Australia",
+        "headline": "New International Education Strategic Framework",
+        "body": "Shifts focus from enrolment volume toward research partnerships, quality, and regional skills shortages\u2014piloting in NT and Tasmania with AUD 4.3M backing.",
+        "links": [
+          {
+            "label": "CASRAI",
+            "url": "https://casrai.org/news/australia-international-education-framework-2026"
+          }
+        ]
+      },
+      {
+        "region": "Netherlands",
+        "headline": "2027 Post-Study Work & Blue Card Salary Thresholds",
+        "body": "Effective Jan 1, 2027 (excl. 8% holiday allowance): \u20ac3,241/mo for eligible recent grads, \u20ac4,523/mo under-30 HSM, and \u20ac4,935/mo recent-grad Blue Card.",
+        "links": [
+          {
+            "label": "Crown World Mobility",
+            "url": "https://www.crownworldmobility.com/insights/immigration-weekly-update-december-10-2026/"
+          }
+        ]
+      },
+      {
+        "region": "Luxembourg",
+        "headline": "Longer Work Permits & Faster Decisions",
+        "body": "Initial salaried permits double to up to 2 years (renewals up to 4), processing drops to 90 days, plus a 3\u20136 month unemployment grace period.",
+        "links": [
+          {
+            "label": "Crown World Mobility",
+            "url": "https://www.crownworldmobility.com/insights/immigration-weekly-update-december-10-2026/"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "UWA Global Excellence Scholarship",
+        "region": "Australia",
+        "deadline": "Dec 22, 2026",
+        "detail": "Up to 20% off tuition fees for full Master's duration (automatic consideration).",
+        "links": [
+          {
+            "label": "CatchThatScholarship",
+            "url": "https://catchthatscholarship.com/blog/australia-masters-scholarships-international-students/"
+          }
+        ]
+      },
+      {
+        "name": "UNSW International Student & Scientia Awards",
+        "region": "Australia",
+        "deadline": "Intake rounds",
+        "detail": "Automatic 20% annual tuition contribution; competitive Scientia offers full tuition or AUD 20,000/yr.",
+        "links": [
+          {
+            "label": "UNSW Sydney",
+            "url": "https://www.unsw.edu.au/study/your-future/international-scholarships"
+          }
+        ]
+      },
+      {
+        "name": "Monash International Tuition Scholarship (MITS)",
+        "region": "Australia",
+        "deadline": "Feb 28, 2027",
+        "detail": "100% tuition plus single OSHC for research Master's and PhD candidates.",
+        "links": [
+          {
+            "label": "CatchThatScholarship",
+            "url": "https://catchthatscholarship.com/blog/australia-masters-scholarships-international-students/"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Use Regular Paper at German VFS",
+        "body": "Avoid hefty consultancy fees and skip thick bond paper\u2014it jams VFS scanners and forces last-minute reprints.",
+        "links": [
+          {
+            "label": "r/germany",
+            "url": "https://www.reddit.com/r/germany/comments/1gxvsk8/my_germany_student_visa_experience_aps/"
+          }
+        ]
+      },
+      {
+        "title": "Don't Over-Index on 'TU9' in Germany",
+        "body": "TU9 is a historical association, not an Ivy League ranking; smaller public universities offer equal rigor with calmer housing markets.",
+        "links": [
+          {
+            "label": "r/studying_in_germany",
+            "url": "https://www.reddit.com/r/studying_in_germany/comments/1mgn970/masters_in_2026_please_give_me_some_tips/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Neuromorphic Engineering & Brain-Inspired Computing",
+      "overview": "Models hardware, sensors, and spiking neural networks after biological brains for ultra-low-power, millisecond-latency edge AI and event-based vision.",
+      "programs": [
+        {
+          "label": "Europe \u2014 ETH Zurich / UZH (MSc Neural Systems & Computation)",
+          "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/neural-systems-and-computation.html",
+          "note": "90 ECTS English-taught bridging neuroscience, neural computation, and neuromorphic hardware."
+        },
+        {
+          "label": "Australia \u2014 Western Sydney University",
+          "url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-neuromorphic-engineering",
+          "note": "Dedicated 1.5-yr Applied & 2-yr Master of Neuromorphic Engineering."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Volcanologist & Volcano Observatory Field Scientist",
+      "overview": "Hike active crater rims, sample fresh lava, deploy seismic/gas sensors, fly monitoring drones, and pull 24-hour eruption watch shifts.",
+      "howToStart": "Earth science, engineering, physics, or CS backgrounds all feed in\u2014stack quantitative modeling, remote sensing, and observatory summer field courses.",
+      "links": [
+        {
+          "label": "USGS Career Guide",
+          "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-what-does-it-take-become-volcanologist"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-10",
+    "issueNumber": 2,
+    "date": "2026-12-10",
+    "displayDate": "December 10, 2026",
+    "title": "Australia's Dec 5 Bridging Visa Reform & GeoAI Earth Observation",
+    "summary": "Offshore-only visas can no longer trigger onshore Bridging Visas A/B/C; record international mobility shifts toward France and Germany.",
+    "readTime": "3 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Australia",
+        "headline": "New Bridging Visa Validity Rule (Dec 5, 2026)",
+        "body": "BVA/B/C applications are now invalid if the substantive visa can only be granted offshore, closing the onshore waiting-queue loophole.",
+        "links": [
+          {
+            "label": "r/AusVisa Law Review",
+            "url": "https://www.reddit.com/r/AusVisa/comments/1ych8qs/new_bridging_visa_rule_from_5_dec_2026_read_the/"
+          }
+        ]
+      },
+      {
+        "region": "Australia",
+        "headline": "12-Month Provider Transfer Lock-In (until Jun 30, 2027)",
+        "body": "Providers generally cannot enroll transferring students before completing 12 months of their principal course (up from 6), and agent commissions on onshore transfers are banned.",
+        "links": [
+          {
+            "label": "Inphase Global",
+            "url": "https://www.inphase.global/news/australia-student-visa-changes-december-2026"
+          }
+        ]
+      },
+      {
+        "region": "Europe",
+        "headline": "Record Mobility Shift to Germany & France",
+        "body": "Germany hit 402,000 international students (~59,000 Indian, +20% YoY) and France issued 118,000 first-time student permits.",
+        "links": [
+          {
+            "label": "ET TravelWorld",
+            "url": "https://travel.economictimes.indiatimes.com/news/education/france-germany-and-uk-see-record-international-student-enrolment-as-study-abroad-preferences-shift/132654946"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "NL Scholarship for Non-EEA Students",
+        "region": "Netherlands",
+        "deadline": "Feb 1 or May 1, 2027",
+        "detail": "\u20ac5,000 toward your first year at participating Dutch universities.",
+        "links": [
+          {
+            "label": "Study in NL",
+            "url": "https://www.studyinnl.org/finances/nl-scholarship"
+          }
+        ]
+      },
+      {
+        "name": "Government of Ireland (GOI-IES)",
+        "region": "Ireland",
+        "deadline": "Opens late Jan 2027",
+        "detail": "Full tuition waiver plus \u20ac10,000 stipend for a 1-year Master's.",
+        "links": [
+          {
+            "label": "UCD Global",
+            "url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/governmentofirelandscholarships/"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Don't Depart Australia Between Completion & 485 Filing",
+        "body": "Lodge your Subclass 485 before flying out after course completion\u2014re-entering on a Subclass 500 risks border refusal.",
+        "links": [
+          {
+            "label": "r/AusVisa",
+            "url": "https://www.reddit.com/r/AusVisa/comments/1yf4e9l/reentering_australia_on_a_student_visa_after/"
+          }
+        ]
+      },
+      {
+        "title": "Germany Tech Market Needs C1 German",
+        "body": "Tuition-free doesn't equal effortless job hunting; C1 German increasingly unlocks engineering and tech offers.",
+        "links": [
+          {
+            "label": "r/studyAbroad",
+            "url": "https://www.reddit.com/r/studyAbroad/comments/1xsc5cm/need_guidance_for_masters_in_germany_dont_ignore/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Geospatial AI (GeoAI) & Earth Observation",
+      "overview": "Combines computer vision, ML, and satellite/drone remote sensing for automated flood/wildfire risk maps, urban digital twins, and climate monitoring.",
+      "programs": [
+        {
+          "label": "Europe \u2014 University of Twente (GeoAI) & Erasmus Copernicus CDE",
+          "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/specialisations/geoai/",
+          "note": "Leading Dutch & joint EU Earth Observation tracks."
+        },
+        {
+          "label": "Australia \u2014 RMIT Master of Geospatial Science",
+          "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-geospatial-science-mc265",
+          "note": "Covers Earth observation, UAV systems, and 3D digital twins."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Scientific & Research Diver",
+      "overview": "Conduct underwater biodiversity surveys, marine archaeology documentation, and sensor deployments across reefs, kelp forests, and polar waters.",
+      "howToStart": "Reach Divemaster level, build survey/photography skills, and earn European Scientific Diver (ESD) certification (e.g. AWI's course in France/Germany).",
+      "links": [
+        {
+          "label": "AWI Scientific Diving",
+          "url": "https://www.awi.de/en/science/special-groups/scientific-diving/scientific-diver.html"
+        },
+        {
+          "label": "PADI Career Guide",
+          "url": "https://www.padi.com/us/en/blog/scuba-diving-job-scientific-research-diver"
+        }
+      ]
+    }
+  },
+  {
+    "id": "issue-2026-12-09",
+    "issueNumber": 1,
+    "date": "2026-12-09",
+    "displayDate": "December 9, 2026",
+    "title": "Inaugural Edition: AUD 1,500 Onshore Charge, UK 18-Mo Rule & Marine Robotics",
+    "summary": "First briefing covering Australia's onshore visa surcharge, Germany's \u20ac11,904 blocked account, Eiffel/Erasmus deadlines, and polar field careers.",
+    "readTime": "4 min read",
+    "tags": [
+      "Australia",
+      "Europe",
+      "Scholarships",
+      "Visa & Policy"
+    ],
+    "policy": [
+      {
+        "region": "Australia",
+        "headline": "New AUD 1,500 Onshore Visa Charge (Nov 28, 2026)",
+        "body": "Lodging Subclass 500 (AUD 4,000 base) or Subclass 485 (AUD 7,250 base) onshore incurs an extra AUD 1,500 per applicant.",
+        "links": [
+          {
+            "label": "Crown World Mobility",
+            "url": "https://www.crownworldmobility.com/insights/immigration-weekly-update-december-3-2026/"
+          }
+        ]
+      },
+      {
+        "region": "UK",
+        "headline": "Graduate Visa Shortens to 18 Months (Jan 1, 2027)",
+        "body": "Bachelor's and Master's graduates applying from Jan 1, 2027 receive 18 months instead of 2 years; filings by Dec 31, 2026 keep 2 years.",
+        "links": [
+          {
+            "label": "IDP IELTS",
+            "url": "https://ielts.idp.com/vietnam/about/news-and-articles/article-uk-graduate-visa-18-month-rule-for-2027-international-students/en-gb"
+          }
+        ]
+      },
+      {
+        "region": "Germany",
+        "headline": "2027 Blocked Account Confirmed at \u20ac11,904/Year",
+        "body": "\u20ac992/month (\u20ac11,904 total) excluding provider fees; APS certificate remains mandatory for Indian applicants.",
+        "links": [
+          {
+            "label": "VisaAssess",
+            "url": "https://visaassess.com/study-abroad/germany-blocked-account/"
+          }
+        ]
+      }
+    ],
+    "scholarships": [
+      {
+        "name": "France Excellence Eiffel Scholarship",
+        "region": "France",
+        "deadline": "Jan 6, 2027 (uni nominations)",
+        "detail": "Up to age 29 Master's nominations sent by French universities to Campus France.",
+        "links": [
+          {
+            "label": "Campus France",
+            "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+          }
+        ]
+      },
+      {
+        "name": "University of Sydney International Stipend",
+        "region": "Australia",
+        "deadline": "Dec 18, 2026 (S2 2027)",
+        "detail": "100% tuition plus AUD 44,293/year stipend (2027 rate) for Master's by Research & PhD.",
+        "links": [
+          {
+            "label": "Scholars4Dev",
+            "url": "https://www.scholars4dev.com/australia-scholarships/"
+          }
+        ]
+      },
+      {
+        "name": "Swedish Institute Global Professionals (SISGP)",
+        "region": "Sweden",
+        "deadline": "Jan 15 uni / Feb 24 SI 2027",
+        "detail": "Fully funded Swedish Master's scholarship.",
+        "links": [
+          {
+            "label": "EuroScholarHub",
+            "url": "https://euroscholarhub.com/latest-european-scholarship-deadlines/"
+          }
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "title": "Fresh-Grad ROI Reality Check",
+        "body": "CS/tech freshers without experience face steep sponsorship hurdles in AU/UK; Dublin suits multinational hiring, Germany suits low-tuition paths with language investment.",
+        "links": [
+          {
+            "label": "r/studyAbroad",
+            "url": "https://www.reddit.com/r/studyAbroad/comments/1sfiwnj/msc_cs_admits_uk_vs_ireland_vs_australia_best/"
+          }
+        ]
+      },
+      {
+        "title": "Buffer \u20ac200\u2013\u20ac300 Above Blocked Account Minimum",
+        "body": "Cover setup and wire charges beyond \u20ac11,904 and wait for the official Sperrbest\u00e4tigung before booking your visa slot.",
+        "links": [
+          {
+            "label": "Studies in Overseas",
+            "url": "https://studiesinoverseas.com/germany-blocked-account-2027-required-amount-documents-visa-rules/"
+          }
+        ]
+      }
+    ],
+    "fieldSpotlight": {
+      "title": "Marine Robotics & Autonomous Ocean Systems",
+      "overview": "Combines AI, underwater acoustics, control systems, and naval engineering for AUVs and uncrewed surface vessels serving offshore wind, seafloor mapping, and conservation.",
+      "programs": [
+        {
+          "label": "Europe \u2014 Erasmus Mundus MIR (Marine & Maritime Intelligent Robotics)",
+          "url": "https://assets-plus.eu/marine-and-maritime-intelligent-robotics-mir/",
+          "note": "2 years across France, Norway (NTNU), Portugal (T\u00e9cnico), or Spain (UJI)."
+        },
+        {
+          "label": "Australia \u2014 Adelaide University (M.Eng Maritime)",
+          "url": "https://adelaide.edu.au/study/degrees/master-of-engineering-maritime/",
+          "note": "Autonomous robotic systems electives + up to 450 hours industry placement."
+        }
+      ]
+    },
+    "nonDeskSpotlight": {
+      "title": "Polar Field Guide & Antarctic Field Training Officer",
+      "overview": "Lead glacier travel, crevasse rescue, sea-ice safety, radio/satellite comms, and helicopter/small-boat logistics for deep-field science teams in Antarctica.",
+      "howToStart": "Build 5+ years of remote wilderness/alpine guiding, outdoor instruction credentials, glacier rescue, WFR, and small marine craft (Coxswain) tickets.",
+      "links": [
+        {
+          "label": "Australian Antarctic Jobs",
+          "url": "https://jobs.antarctica.gov.au/jobs-in-antarctica/station-support/senior-field-training-officer/"
+        },
+        {
+          "label": "British Antarctic Survey",
+          "url": "https://www.bas.ac.uk/jobs/jobs-in-antarctica/"
+        }
+      ]
+    }
+  }
+]
