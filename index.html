@@ -493,11 +493,19 @@
           <input id="ghSavedPath" type="text" value="data/saved.json" class="w-full px-3 py-2 border-2 border-[#131313] dark:border-white/25 bg-white dark:bg-[#0D0D10] font-mono text-xs focus:outline-none focus:border-[#3D00FF]" />
         </label>
         <label class="space-y-1 block sm:col-span-2">
-          <span class="font-mono text-[10px] font-black uppercase tracking-wider text-neutral-500">Fine-Grained Personal Access Token (Contents: Read &amp; Write)</span>
+          <span class="font-mono text-[10px] font-black uppercase tracking-wider text-[#3D00FF] dark:text-[#3CFFCF]">Private Gist ID (keeps Saved &amp; Favourites private)</span>
+          <input id="ghGistId" type="text" placeholder="Leave blank to auto-create a secret Gist on Push" class="w-full px-3 py-2 border-2 border-[#3D00FF] dark:border-[#3CFFCF] bg-white dark:bg-[#0D0D10] font-mono text-xs focus:outline-none" />
+        </label>
+        <label class="space-y-1 block sm:col-span-2">
+          <span class="font-mono text-[10px] font-black uppercase tracking-wider text-neutral-500">Personal Access Token (Contents: R/W + Gists: R/W for private sync)</span>
           <input id="ghToken" type="password" placeholder="github_pat_..." autocomplete="off" class="w-full px-3 py-2 border-2 border-[#131313] dark:border-white/25 bg-white dark:bg-[#0D0D10] font-mono text-xs focus:outline-none focus:border-[#3D00FF]" />
         </label>
       </div>
 
+      <label class="flex items-center gap-2 text-xs font-medium cursor-pointer select-none">
+        <input id="ghUseGist" type="checkbox" class="w-4 h-4 accent-[#3D00FF]" />
+        <span>Store Saved &amp; Favourites in a <strong>Private GitHub Gist</strong> (recommended for public repos)</span>
+      </label>
       <label class="flex items-center gap-2 text-xs font-medium cursor-pointer select-none">
         <input id="ghAutoSync" type="checkbox" class="w-4 h-4 accent-[#3D00FF]" checked />
         <span>Automatically push to GitHub when I publish an issue, ★ Fav, or Save</span>
@@ -4002,7 +4010,7 @@
       briefingTime: readStore(LS_BRIEFING_TIME_KEY, "09:00"),
       lastAlarmDate: null,
       remoteIssues: [],
-      syncConfig: readStore(LS_SYNC_KEY, { owner: "", repo: "", branch: "main", issuesPath: "data/issues.json", savedPath: "data/saved.json", token: "", autoSync: true, lastSynced: "" })
+      syncConfig: readStore(LS_SYNC_KEY, { owner: "", repo: "", branch: "main", issuesPath: "data/issues.json", savedPath: "data/saved.json", gistId: "", useGist: false, token: "", autoSync: true, lastSynced: "" })
     };
 
     function getAllIssues() {
@@ -4640,7 +4648,7 @@
     // ── GitHub Cloud Sync Helpers ──────────────────────────────────────────────
     function isSyncConfigured() {
       const c = state.syncConfig || {};
-      return Boolean(c.owner && c.repo && c.token);
+      return Boolean(c.token && ((c.owner && c.repo) || c.useGist || c.gistId));
     }
 
     function utf8ToB64(str) {
@@ -4672,7 +4680,9 @@
       }
       if (txt) {
         txt.textContent = connected
-          ? `Connected: ${state.syncConfig.owner}/${state.syncConfig.repo}`
+          ? (state.syncConfig.useGist || state.syncConfig.gistId
+              ? `Connected: Private Gist${state.syncConfig.gistId ? " (" + state.syncConfig.gistId.slice(0, 8) + "…)" : ""}`
+              : `Connected: ${state.syncConfig.owner}/${state.syncConfig.repo}`)
           : "Mode: Local-only (browser storage)";
       }
       if (last) {
@@ -4688,7 +4698,10 @@
       setVal("ghBranch", c.branch || "main");
       setVal("ghIssuesPath", c.issuesPath || "data/issues.json");
       setVal("ghSavedPath", c.savedPath || "data/saved.json");
+      setVal("ghGistId", c.gistId || "");
       setVal("ghToken", c.token);
+      const gistEl = document.getElementById("ghUseGist");
+      if (gistEl) gistEl.checked = Boolean(c.useGist || c.gistId);
       const autoEl = document.getElementById("ghAutoSync");
       if (autoEl) autoEl.checked = c.autoSync !== false;
       updateSyncUI();
@@ -4701,6 +4714,8 @@
         branch: (document.getElementById("ghBranch")?.value || "main").trim(),
         issuesPath: (document.getElementById("ghIssuesPath")?.value || "data/issues.json").trim(),
         savedPath: (document.getElementById("ghSavedPath")?.value || "data/saved.json").trim(),
+        gistId: (document.getElementById("ghGistId")?.value || "").trim(),
+        useGist: Boolean(document.getElementById("ghUseGist")?.checked),
         token: (document.getElementById("ghToken")?.value || "").trim(),
         autoSync: Boolean(document.getElementById("ghAutoSync")?.checked),
         lastSynced: state.syncConfig?.lastSynced || ""
@@ -4843,19 +4858,82 @@
       }
     }
 
+    const GIST_FILENAME = "meridian-saved.json";
+
+    async function ghPullSavedGist() {
+      const c = state.syncConfig;
+      if (!c.gistId) return null;
+      const res = await fetch(`https://api.github.com/gists/${encodeURIComponent(c.gistId)}`, {
+        headers: {
+          "Authorization": `Bearer ${c.token}`,
+          "Accept": "application/vnd.github+json"
+        },
+        cache: "no-store"
+      });
+      if (!res.ok) throw new Error(`Gist pull failed (${res.status}). Check Gist ID & token Gists permission.`);
+      const data = await res.json();
+      const file = data.files && data.files[GIST_FILENAME];
+      if (!file || !file.content) return null;
+      return JSON.parse(file.content);
+    }
+
+    async function ghPushSavedGist(savedPayload) {
+      const c = state.syncConfig;
+      const body = {
+        description: "Meridian Dispatch — Private Saved & Favourites",
+        public: false,
+        files: {
+          [GIST_FILENAME]: { content: JSON.stringify(savedPayload, null, 2) }
+        }
+      };
+      const isCreate = !c.gistId;
+      const url = isCreate
+        ? "https://api.github.com/gists"
+        : `https://api.github.com/gists/${encodeURIComponent(c.gistId)}`;
+      const res = await fetch(url, {
+        method: isCreate ? "POST" : "PATCH",
+        headers: {
+          "Authorization": `Bearer ${c.token}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(body)
+      });
+      if (!res.ok) throw new Error(`Gist push failed (${res.status}). Ensure token has Gists: Read & write.`);
+      const data = await res.json();
+      if (isCreate && data.id) {
+        state.syncConfig.gistId = data.id;
+        state.syncConfig.useGist = true;
+        writeStore(LS_SYNC_KEY, state.syncConfig);
+        const el = document.getElementById("ghGistId");
+        if (el) el.value = data.id;
+        const chk = document.getElementById("ghUseGist");
+        if (chk) chk.checked = true;
+        showToast(`Created private Gist: ${data.id.slice(0, 8)}…`);
+      }
+      return data;
+    }
+
     async function pullFromGitHub(silent = false) {
       const errEl = document.getElementById("syncErrorMsg");
       if (errEl) errEl.classList.add("hidden");
       try {
         if (!isSyncConfigured()) throw new Error("Enter Owner, Repo, and Token first.");
-        const issuesFile = await ghGetFile(state.syncConfig.issuesPath || "data/issues.json");
-        if (issuesFile && issuesFile.content) {
-          const parsed = JSON.parse(b64ToUtf8(issuesFile.content));
-          if (Array.isArray(parsed)) state.remoteIssues = parsed;
+        if (state.syncConfig.owner && state.syncConfig.repo) {
+          const issuesFile = await ghGetFile(state.syncConfig.issuesPath || "data/issues.json");
+          if (issuesFile && issuesFile.content) {
+            const parsed = JSON.parse(b64ToUtf8(issuesFile.content));
+            if (Array.isArray(parsed)) state.remoteIssues = parsed;
+          }
         }
-        const savedFile = await ghGetFile(state.syncConfig.savedPath || "data/saved.json");
-        if (savedFile && savedFile.content) {
-          const s = JSON.parse(b64ToUtf8(savedFile.content));
+        let s = null;
+        if (state.syncConfig.useGist || state.syncConfig.gistId) {
+          s = await ghPullSavedGist();
+        } else if (state.syncConfig.owner && state.syncConfig.repo) {
+          const savedFile = await ghGetFile(state.syncConfig.savedPath || "data/saved.json");
+          if (savedFile && savedFile.content) s = JSON.parse(b64ToUtf8(savedFile.content));
+        }
+        if (s) {
           if (Array.isArray(s.favorites)) state.favItems = s.favorites;
           if (Array.isArray(s.savedHeadlines)) state.savedItems = s.savedHeadlines;
           if (Array.isArray(s.savedEditionIds)) state.savedIds = s.savedEditionIds;
@@ -4884,7 +4962,7 @@
           if (!silent) throw new Error("Enter Owner, Repo, and Token first.");
           return;
         }
-        if (target === "all" || target === "issues") {
+        if ((target === "all" || target === "issues") && state.syncConfig.owner && state.syncConfig.repo) {
           await ghPutFile(state.syncConfig.issuesPath || "data/issues.json", getAllIssues(), "Update Meridian Dispatch archive");
         }
         if (target === "all" || target === "saved") {
@@ -4894,7 +4972,11 @@
             savedHeadlines: state.savedItems,
             savedEditionIds: state.savedIds
           };
-          await ghPutFile(state.syncConfig.savedPath || "data/saved.json", savedPayload, "Update Meridian saved & favourites");
+          if (state.syncConfig.useGist || state.syncConfig.gistId) {
+            await ghPushSavedGist(savedPayload);
+          } else if (state.syncConfig.owner && state.syncConfig.repo) {
+            await ghPutFile(state.syncConfig.savedPath || "data/saved.json", savedPayload, "Update Meridian saved & favourites");
+          }
         }
         state.syncConfig.lastSynced = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
         writeStore(LS_SYNC_KEY, state.syncConfig);
