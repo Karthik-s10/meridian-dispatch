@@ -91,7 +91,7 @@
         </button>
         <button id="reminderModalBtn" class="flex items-center gap-1.5 px-3 py-1.5 text-[11px] font-black uppercase tracking-wider border border-white/30 hover:border-[#3CFFCF] hover:text-[#3CFFCF] transition-colors" title="9:00 AM Reminder &amp; Deploy">
           <i data-lucide="bell-ring" class="w-3.5 h-3.5"></i>
-          <span class="hidden lg:inline">9 AM Alert</span>
+          <span id="headerTimeLabel" class="hidden lg:inline">9 AM Alert</span>
         </button>
         <button id="addIssueModalBtn" class="flex items-center gap-1.5 px-3.5 py-1.5 text-[11px] font-black uppercase tracking-wider bg-[#3D00FF] hover:bg-[#FA4B2A] text-white transition-colors" title="Add New Daily Issue">
           <i data-lucide="plus" class="w-3.5 h-3.5"></i>
@@ -152,7 +152,7 @@
                   <div class="pt-1 flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-white/70">
                     <span class="text-[#3CFFCF] font-bold">BY MERIDIAN DESK</span>
                     <span>/</span>
-                    <span>9:00 AM EDITION</span>
+                    <span id="tickerTimeLabel">9:00 AM EDITION</span>
                   </div>
                 </div>
               </div>
@@ -234,15 +234,15 @@
           <!-- 9 AM Alert Block -->
           <div class="bg-[#131313] text-white border-2 border-[#131313] dark:border-[#3CFFCF] p-5 space-y-3 verge-hard-shadow">
             <div class="flex items-center justify-between border-b border-white/15 pb-2">
-              <span class="font-mono text-[11px] uppercase tracking-[0.18em] font-black text-[#3CFFCF]">9:00 AM Dispatch</span>
+              <span id="sideTimeBadge" class="font-mono text-[11px] uppercase tracking-[0.18em] font-black text-[#3CFFCF]">9:00 AM Dispatch</span>
               <i data-lucide="bell" class="w-4 h-4 text-[#3CFFCF]"></i>
             </div>
             <p class="text-xs text-white/80 leading-relaxed">
-              Generated overnight by your Gemini task. Add a recurring 9:00 AM Calendar invite or subscribe via RSS.
+              Generated daily on GitHub Actions. Set your briefing time inside Alert settings or add a Calendar invite.
             </p>
             <div class="grid grid-cols-2 gap-2 pt-1">
               <button id="sideIcsBtn" class="py-2 text-[11px] font-black uppercase tracking-wider bg-[#3CFFCF] hover:bg-white text-[#131313] transition-colors">
-                9 AM .ics
+                <span id="sideIcsLabel">9 AM .ics</span>
               </button>
               <button id="sideRssBtn" class="py-2 text-[11px] font-black uppercase tracking-wider border border-white/35 hover:border-[#3CFFCF] hover:text-[#3CFFCF] text-white transition-colors">
                 RSS XML
@@ -364,7 +364,7 @@
       <div class="flex items-start justify-between gap-3 border-b-2 border-[#131313] dark:border-white/20 pb-3">
         <div>
           <div class="font-mono text-[10px] font-black uppercase tracking-[0.2em] text-[#3D00FF] dark:text-[#3CFFCF]">Setup &amp; Alerts</div>
-          <h3 class="font-display font-black text-2xl uppercase tracking-tight">9:00 AM Reminder &amp; Hosting</h3>
+          <h3 id="modalTimeHeading" class="font-display font-black text-2xl uppercase tracking-tight">Daily Schedule &amp; Alerts</h3>
         </div>
         <button data-close-modal="reminderModal" class="p-1 hover:bg-[#131313] hover:text-white transition-colors">
           <i data-lucide="x" class="w-5 h-5"></i>
@@ -372,8 +372,8 @@
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div class="border-l-4 border-[#3CFFCF] border border-[#131313]/20 dark:border-white/15 p-4 space-y-2.5 bg-[#F4F4F5] dark:bg-[#0D0D10]">
-          <div class="font-mono text-xs font-black uppercase tracking-wider">9:00 AM Calendar Alert</div>
-          <p class="text-xs text-neutral-600 dark:text-neutral-300 leading-relaxed">Recurring daily 9:00 AM IST <code>.ics</code> invite for Google, Apple, or Outlook Calendar.</p>
+          <div id="modalIcsHeading" class="font-mono text-xs font-black uppercase tracking-wider">9:00 AM Calendar Alert</div>
+          <p id="modalIcsDesc" class="text-xs text-neutral-600 dark:text-neutral-300 leading-relaxed">Recurring daily 9:00 AM IST <code>.ics</code> invite for Google, Apple, or Outlook Calendar.</p>
           <button id="modalIcsBtn" class="w-full py-2 text-[11px] font-black uppercase tracking-wider bg-[#3CFFCF] hover:bg-[#131313] hover:text-white text-[#131313] transition-colors">Download .ics Invite</button>
         </div>
         <div class="border-l-4 border-[#3D00FF] border border-[#131313]/20 dark:border-white/15 p-4 space-y-2.5 bg-[#F4F4F5] dark:bg-[#0D0D10]">
@@ -382,10 +382,26 @@
           <button id="modalRssBtn" class="w-full py-2 text-[11px] font-black uppercase tracking-wider bg-[#3D00FF] hover:bg-[#FA4B2A] text-white transition-colors">Download feed.xml</button>
         </div>
       </div>
+      <div class="border-l-4 border-[#FA4B2A] border border-[#131313]/25 dark:border-white/20 p-4 space-y-3 bg-[#F4F4F5] dark:bg-[#0D0D10]">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="font-mono text-xs font-black uppercase tracking-wider">Daily Briefing Time (IST)</div>
+            <div class="text-xs text-neutral-600 dark:text-neutral-400">Updates webpage alerts and pushes the UTC <code>cron</code> schedule into <code>.github/workflows/daily_briefing.yml</code> when Sync is connected.</div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <input id="briefingTimeInput" type="time" value="09:00" class="px-2.5 py-1.5 font-mono text-sm font-bold bg-white dark:bg-[#16161B] border-2 border-[#131313] dark:border-white/30" />
+            <button id="saveBriefingTimeBtn" class="px-3.5 py-2 text-[11px] font-black uppercase tracking-wider bg-[#FA4B2A] hover:bg-[#131313] text-white transition-colors">Save &amp; Sync</button>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] text-neutral-600 dark:text-neutral-400">
+          <span>GitHub Actions UTC cron: <code id="briefingCronPreview" class="font-bold text-[#3D00FF] dark:text-[#3CFFCF]">30 3 * * *</code></span>
+          <span id="briefingSyncStatus" class="font-bold"></span>
+        </div>
+      </div>
       <div class="border border-[#131313]/25 dark:border-white/20 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <div class="text-xs font-black uppercase tracking-wider">In-Browser 9:00 AM Alert</div>
-          <div class="text-xs text-neutral-600 dark:text-neutral-400">Triggers a 9:00 AM reminder whenever this page is open.</div>
+          <div id="modalAlarmHeading" class="text-xs font-black uppercase tracking-wider">In-Browser 9:00 AM Alert</div>
+          <div id="modalAlarmDesc" class="text-xs text-neutral-600 dark:text-neutral-400">Triggers a 9:00 AM reminder whenever this page is open.</div>
         </div>
         <button id="toggleAlarmBtn" class="px-3.5 py-2 text-[11px] font-black uppercase tracking-wider border-2 border-[#131313] dark:border-white/30 hover:bg-[#131313] hover:text-white transition-colors shrink-0">Enable 9 AM Alert</button>
       </div>
@@ -3956,6 +3972,7 @@
     const LS_FAV_ITEMS_KEY = "meridian_fav_items_v1";
     const LS_THEME_KEY = "meridian_theme_v1";
     const LS_ALARM_KEY = "meridian_alarm_enabled_v1";
+    const LS_BRIEFING_TIME_KEY = "meridian_briefing_time_v1";
     const LS_SYNC_KEY = "meridian_gh_sync_v1";
 
     // ── Safe Storage Helpers ───────────────────────────────────────────────────
@@ -3982,6 +3999,7 @@
       spotlightTab: "field",
       savedTab: "all",
       alarmEnabled: readStore(LS_ALARM_KEY, false),
+      briefingTime: readStore(LS_BRIEFING_TIME_KEY, "09:00"),
       lastAlarmDate: null,
       remoteIssues: [],
       syncConfig: readStore(LS_SYNC_KEY, { owner: "", repo: "", branch: "main", issuesPath: "data/issues.json", savedPath: "data/saved.json", token: "", autoSync: true, lastSynced: "" })
@@ -4726,6 +4744,105 @@
       return res.json();
     }
 
+    async function ghPutRawFile(path, rawText, message) {
+      const c = state.syncConfig;
+      const existing = await ghGetFile(path);
+      const url = `https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${path.split("/").map(encodeURIComponent).join("/")}`;
+      const body = {
+        message,
+        content: utf8ToB64(rawText),
+        branch: c.branch || "main"
+      };
+      if (existing && existing.sha) body.sha = existing.sha;
+      const res = await fetch(url, {
+        method: "PUT",
+        headers: {
+          "Authorization": `Bearer ${c.token}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(body)
+      });
+      if (!res.ok) throw new Error(`GitHub write failed (${res.status}) for ${path}. Ensure token has Workflows: Read & write.`);
+      return res.json();
+    }
+
+    function parseBriefingTime(hhmm) {
+      const m = /^([01]?\d|2[0-3]):([0-5]\d)$/.exec(String(hhmm || "").trim());
+      return m ? { hour: Number(m[1]), minute: Number(m[2]) } : { hour: 9, minute: 0 };
+    }
+
+    function formatTime12(hhmm) {
+      const { hour, minute } = parseBriefingTime(hhmm);
+      const ampm = hour >= 12 ? "PM" : "AM";
+      const h12 = hour % 12 || 12;
+      const minStr = String(minute).padStart(2, "0");
+      return minute === 0 ? `${h12} ${ampm}` : `${h12}:${minStr} ${ampm}`;
+    }
+
+    function formatTime12Full(hhmm) {
+      const { hour, minute } = parseBriefingTime(hhmm);
+      const ampm = hour >= 12 ? "PM" : "AM";
+      const h12 = hour % 12 || 12;
+      return `${h12}:${String(minute).padStart(2, "0")} ${ampm}`;
+    }
+
+    function istToUtcCron(hhmm) {
+      const { hour, minute } = parseBriefingTime(hhmm);
+      const totalUtc = ((hour * 60 + minute - 330) % 1440 + 1440) % 1440;
+      const utcH = Math.floor(totalUtc / 60);
+      const utcM = totalUtc % 60;
+      return `${utcM} ${utcH} * * *`;
+    }
+
+    function applyBriefingTimeUI() {
+      const t = state.briefingTime || "09:00";
+      const shortLbl = formatTime12(t);
+      const fullLbl = formatTime12Full(t);
+      const cron = istToUtcCron(t);
+      const setTxt = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+      setTxt("headerTimeLabel", `${shortLbl} Alert`);
+      setTxt("tickerTimeLabel", `${fullLbl} EDITION`);
+      setTxt("sideTimeBadge", `${fullLbl} Dispatch`);
+      setTxt("sideIcsLabel", `${shortLbl} .ics`);
+      setTxt("modalIcsHeading", `${fullLbl} Calendar Alert`);
+      setTxt("modalAlarmHeading", `In-Browser ${fullLbl} Alert`);
+      setTxt("modalAlarmDesc", `Triggers a ${fullLbl} reminder whenever this page is open.`);
+      setTxt("briefingCronPreview", cron);
+      const icsDesc = document.getElementById("modalIcsDesc");
+      if (icsDesc) icsDesc.innerHTML = `Recurring daily ${fullLbl} IST <code>.ics</code> invite for Google, Apple, or Outlook Calendar.`;
+      const inp = document.getElementById("briefingTimeInput");
+      if (inp) inp.value = t;
+      applyBriefingTimeUI();
+    }
+
+    async function syncWorkflowSchedule(hhmm) {
+      const statusEl = document.getElementById("briefingSyncStatus");
+      if (!isSyncConfigured()) {
+        if (statusEl) statusEl.textContent = "Saved locally (connect Sync to update GitHub workflow)";
+        showToast(`Briefing time set to ${formatTime12Full(hhmm)} IST`);
+        return;
+      }
+      if (statusEl) statusEl.textContent = "Updating workflow on GitHub...";
+      try {
+        const wfPath = ".github/workflows/daily_briefing.yml";
+        const fileObj = await ghGetFile(wfPath);
+        if (!fileObj || !fileObj.content) throw new Error("Workflow file not found on branch.");
+        const currentYml = b64ToUtf8(fileObj.content);
+        const newCron = istToUtcCron(hhmm);
+        const updatedYml = currentYml.replace(/cron:\s*["'][^"']+["']/, `cron: "${newCron}"`);
+        if (updatedYml === currentYml && !currentYml.includes(`cron: "${newCron}"`)) {
+          throw new Error("Could not locate cron line in workflow YAML.");
+        }
+        await ghPutRawFile(wfPath, updatedYml, `chore: update daily schedule to ${hhmm} IST (${newCron} UTC)`);
+        if (statusEl) statusEl.textContent = `Synced to GitHub (${newCron} UTC)`;
+        showToast(`Updated website & GitHub cron to ${formatTime12Full(hhmm)} IST`);
+      } catch (err) {
+        if (statusEl) statusEl.textContent = err.message || "GitHub workflow sync failed";
+        showToast("Saved locally; check token Workflows permission");
+      }
+    }
+
     async function pullFromGitHub(silent = false) {
       const errEl = document.getElementById("syncErrorMsg");
       if (errEl) errEl.classList.add("hidden");
@@ -4819,7 +4936,8 @@
     function downloadIcsReminder() {
       const now = new Date();
       const pad = n => String(n).padStart(2, "0");
-      const dtStart = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}T090000`;
+      const { hour: icsH, minute: icsM } = parseBriefingTime(state.briefingTime || "09:00");
+      const dtStart = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}T${pad(icsH)}${pad(icsM)}00`;
       const ics = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
@@ -4835,13 +4953,13 @@
         "BEGIN:VALARM",
         "TRIGGER:-PT0M",
         "ACTION:DISPLAY",
-        "DESCRIPTION:Your 9:00 AM Meridian Dispatch edition is ready!",
+        "DESCRIPTION:Your " + formatTime12Full(state.briefingTime) + " Meridian Dispatch edition is ready!",
         "END:VALARM",
         "END:VEVENT",
         "END:VCALENDAR"
       ].join("\r\n");
       downloadFile("meridian-dispatch-9am.ics", ics, "text/calendar;charset=utf-8");
-      showToast("Downloaded 9:00 AM recurring calendar invite");
+      showToast(`Downloaded ${formatTime12Full(state.briefingTime)} recurring calendar invite`);
     }
 
     function downloadRssFeed() {
@@ -4874,7 +4992,8 @@
     function updateAlarmButton() {
       const btn = document.getElementById("toggleAlarmBtn");
       if (!btn) return;
-      btn.textContent = state.alarmEnabled ? "9 AM Alert Active" : "Enable 9 AM Alert";
+      const lbl = formatTime12(state.briefingTime || "09:00");
+      btn.textContent = state.alarmEnabled ? `${lbl} Alert Active` : `Enable ${lbl} Alert`;
       btn.className = state.alarmEnabled
         ? "px-3.5 py-2 rounded-lg text-xs font-semibold bg-emerald-700 text-white hover:bg-emerald-800 transition-colors shrink-0"
         : "px-3.5 py-2 rounded-lg text-xs font-semibold border border-borderWarm dark:border-nightBorder bg-subtle dark:bg-nightSubtle hover:bg-borderWarm/60 transition-colors shrink-0";
@@ -4887,12 +5006,14 @@
         if (!state.alarmEnabled) return;
         const now = new Date();
         const today = now.toISOString().slice(0, 10);
-        if (now.getHours() === 9 && now.getMinutes() === 0 && state.lastAlarmDate !== today) {
+        const { hour: targetH, minute: targetM } = parseBriefingTime(state.briefingTime || "09:00");
+        const fullLbl = formatTime12Full(state.briefingTime || "09:00");
+        if (now.getHours() === targetH && now.getMinutes() === targetM && state.lastAlarmDate !== today) {
           state.lastAlarmDate = today;
-          showToast("9:00 AM — Time to read today's Meridian Dispatch!");
+          showToast(`${fullLbl} — Time to read today's Meridian Dispatch!`);
           try {
             if ("Notification" in window && Notification.permission === "granted") {
-              new Notification("Meridian Dispatch", { body: "Your 9:00 AM Europe & Australia Master's edition is ready." });
+              new Notification("Meridian Dispatch", { body: `Your ${fullLbl} Europe & Australia Master's edition is ready.` });
             }
           } catch {}
         }
@@ -5157,7 +5278,7 @@
         });
       }
 
-      // Alarm toggle
+      // Alarm toggle & configurable briefing time
       document.getElementById("toggleAlarmBtn").addEventListener("click", () => {
         state.alarmEnabled = !state.alarmEnabled;
         writeStore(LS_ALARM_KEY, state.alarmEnabled);
@@ -5165,8 +5286,26 @@
         if (state.alarmEnabled && "Notification" in window && Notification.permission === "default") {
           try { Notification.requestPermission(); } catch {}
         }
-        showToast(state.alarmEnabled ? "In-browser 9:00 AM alert enabled" : "In-browser alert paused");
+        const lbl = formatTime12Full(state.briefingTime || "09:00");
+        showToast(state.alarmEnabled ? `In-browser ${lbl} alert enabled` : "In-browser alert paused");
       });
+      const timeInput = document.getElementById("briefingTimeInput");
+      if (timeInput) {
+        timeInput.addEventListener("input", () => {
+          const cronEl = document.getElementById("briefingCronPreview");
+          if (cronEl) cronEl.textContent = istToUtcCron(timeInput.value);
+        });
+      }
+      const saveTimeBtn = document.getElementById("saveBriefingTimeBtn");
+      if (saveTimeBtn) {
+        saveTimeBtn.addEventListener("click", async () => {
+          const val = (document.getElementById("briefingTimeInput")?.value || "09:00").trim();
+          state.briefingTime = val;
+          writeStore(LS_BRIEFING_TIME_KEY, val);
+          applyBriefingTimeUI();
+          await syncWorkflowSchedule(val);
+        });
+      }
 
       // Template loader
       document.getElementById("copyTemplateBtn").addEventListener("click", () => {
