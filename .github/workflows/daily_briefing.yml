@@ -1,0 +1,44 @@
+name: Daily Meridian Dispatch Briefing
+
+on:
+  schedule:
+    # Runs daily at 02:30 UTC = 08:00 AM IST (live before your 9:00 AM reminder)
+    - cron: "30 2 * * *"
+  workflow_dispatch: # Lets you click "Run workflow" manually to test anytime
+
+permissions:
+  contents: write
+
+jobs:
+  publish-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install --quiet requests
+
+      - name: Generate today's issue & update RSS feed
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-helium
+          GEMINI_THINKING_LEVEL: medium
+        run: python scripts/update_briefing.py
+
+      - name: Commit and push updated archive
+        run: |
+          git config user.name "meridian-dispatch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/issues.json feed.xml
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: publish Meridian Dispatch ($(TZ=Asia/Kolkata date +%Y-%m-%d))"
+            git push
+          fi
